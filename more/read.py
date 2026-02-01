@@ -1,0 +1,5 @@
+stream = open('./demo.txt', 'rt')
+print('\nIs this readable? ' + str(stream.readable()))
+print('\nRead One Character : ' + stream.read(1))
+print('\nRead to end of line : ' + stream.readline())
+print('\nRead all lines to end of file :\n' + str(stream.readlines()))
